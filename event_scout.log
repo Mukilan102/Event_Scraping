@@ -2029,3 +2029,22 @@
   Errors     : 1
 ============================================================
 
+2026-11-30 14:11:19,389 [INFO] ============================================================
+2026-11-30 14:11:19,389 [INFO] HARTS Event Scout starting — 2026-11-30
+2026-11-30 14:11:19,389 [INFO] ============================================================
+2026-11-30 14:11:19,389 [INFO] PHASE 1 — Discovering URLs across 50 queries …
+2026-11-30 14:11:19,390 [ERROR] PHASE 1 failed: Invalid impersonate: "safari_15.5"
+2026-11-30 14:11:19,390 [INFO] PHASE 2 — Extracting event details from 0 pages …
+2026-11-30 14:11:19,390 [INFO] PHASE 2 complete — 0 events scored ≥6.
+2026-11-30 14:11:19,390 [INFO] PHASE 3 — Updating Excel: HARTS_Events.xlsx
+2026-11-30 14:11:19,392 [INFO]   Loaded existing file (0 rows).
+2026-11-30 14:11:19,395 [INFO] PHASE 3 complete — 0 new events added.
+2026-11-30 14:11:19,395 [INFO] PHASE 4 — M365 reminders are currently disabled.
+2026-11-30 14:11:19,395 [INFO] 
+============================================================
+  HARTS Event Scout — Run Summary
+  Date       : 30 November 2026
+  New events : 0
+  Errors     : 1
+============================================================
+
